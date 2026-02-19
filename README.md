@@ -76,3 +76,11 @@ Each manual contains step-by-step procedures, inspection points, and conceptual 
 - Repository owner: Your Name  
 - Contributions welcome — submit pull requests or suggestions for new manuals  
 - For questions about procedures or pricing, please refer to manuals in the repository
+farm-equipment-maintenance/
+├── README.md
+├── manuals/
+│   └── decaker_cleaning.md
+├── diagrams/
+│   └── decaker_flow.png  (placeholder image)
+└── pricing/
+    └── decaker_pricing.md
